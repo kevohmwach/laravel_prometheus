@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/home/kevoh/.config/herd-lite/bin/php",
+                "/home/kevoh/apps/lavarel_prometheus/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
